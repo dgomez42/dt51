@@ -9,6 +9,9 @@ The code in this repository pertains to version 5.1 of the synthesizer, which da
 These files were originally shared by a former Fonix Corp. developer on September 15, 2023 and preserved on a server at [datajake.braillescreen.net](https://datajake.braillescreen.net/TTS/DECtalk/SourceCodeArchive/).
 ## What's changed?
 This fork is mainly to fix the issue of the voices clipping in their default state.
+
+The `dt460` folder builds DECtalk 5.1's phoneme tables and transition rules on the DECtalk 4.60 engine, with the
+classic sound (4.0 intonation, user-guide voices, A440 singing, BF/BR/LA, no HLsyn). See [dt460/README.md](dt460/README.md).
 ## Supported Languages
 DECtalk 5.1 supported the following languages:
 * US English
