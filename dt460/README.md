@@ -7,6 +7,11 @@ DECtalk 4.60 engine with the classic sound:
 - voice definitions from the DECtalk user guide;
 - singing at exactly A = 440 Hz with smooth glides, and the correct pitch offset;
 - classic Klatt synthesizer (no HLsyn), classic tilt; BF, BR and LA all work;
+- head size that changes smoothly from 65 to 145: each voice keeps its own loudness at every head size, without
+  clipping or squawks, and the default voices sound exactly as before;
+- a speaking rate from 20 to 960 words a minute: the phonetics work between 75 and 180 and faster or slower speech
+  plays the same frames shorter or longer, so fast speech no longer slurs and slow speech adds no extra phrase breaks;
+  sung notes keep their length at any rate;
 - US English, UK English, Castilian Spanish, Latin American Spanish and German; 11 or 10 kHz;
 - no licence check.
 
